@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Fichiers sources">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Fichiers d%27en-tête">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Fichiers de ressources">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Fichiers de ressources\AfficheMenu">
+      <UniqueIdentifier>{96304bad-d194-479c-acaa-959c53a66bdd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers de ressources\Alphabet">
+      <UniqueIdentifier>{df2ed3d4-f003-4ddf-afbb-9da73c17e1f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fichiers de ressources\Mots">
+      <UniqueIdentifier>{e4854bf8-7fba-4be2-912e-80d765ca577e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+    <ClCompile Include="mesFonctions.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="mesFonctions.h">
+      <Filter>Fichiers d%27en-tête</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="AfficheMenu\Taxon.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\TaxonOption1.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\TaxonOption2.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\TaxonOption3.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\Quitter.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="TaxonLogo.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="Alphabet\A.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\B.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\C.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\D.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\E.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\F.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\G.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\H.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\I.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\J.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\K.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\L.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\M.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\N.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\O.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\P.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\Q.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\R.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\S.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\T.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\U.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\V.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\W.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\X.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\Y.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Alphabet\Z.txt">
+      <Filter>Fichiers de ressources\Alphabet</Filter>
+    </Text>
+    <Text Include="Mots\mot3lettres.txt">
+      <Filter>Fichiers de ressources\Mots</Filter>
+    </Text>
+    <Text Include="Mots\mot4lettres.txt">
+      <Filter>Fichiers de ressources\Mots</Filter>
+    </Text>
+    <Text Include="AfficheMenu\Defaite.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\Victoire.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="AfficheMenu\TaxonOption4.txt">
+      <Filter>Fichiers de ressources\AfficheMenu</Filter>
+    </Text>
+    <Text Include="Mots\mot5lettres.txt">
+      <Filter>Fichiers de ressources\Mots</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md">
+      <Filter>Fichiers de ressources</Filter>
+    </None>
+    <None Include=".gitignore">
+      <Filter>Fichiers de ressources</Filter>
+    </None>
+  </ItemGroup>
+</Project>
